@@ -1,0 +1,17 @@
+# Lokale Zugangsdaten
+.env
+.env.*
+!.env.example
+
+# Rust- und ESP-Build-Artefakte
+/target/
+/build/
+/managed_components/
+/sdkconfig
+/sdkconfig.old
+
+# Editor- und Betriebssystemdateien
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
